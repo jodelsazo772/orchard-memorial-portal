@@ -1,0 +1,15 @@
+{
+  "name": "orchard-memorial-portal",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "orchard-memorial-db",
+      "database_id": "6dfdc059-ca6d-4691-9655-7918c2791463"
+    }
+  ]
+}
